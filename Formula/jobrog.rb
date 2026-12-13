@@ -1,8 +1,8 @@
 class Jobrog < Formula
   desc "Command-line time tracking and note taking utility"
   homepage "https://github.com/dfhoughton/jobrog"
-  url "https://github.com/dfhoughton/jobrog/archive/1.0.2.tar.gz"
-  sha256 "1af0c8b66da09b1c12aaab745a62c2ddfa07333fbada67d0fc0183dbdc863b8b"
+  url "https://github.com/dfhoughton/jobrog/archive/refs/tags/2.0.2.tar.gz"
+  sha256 "0271a0c731a64dd10f9f2d1e48bd3a1344c8b1a8c634829d208cb312f827330a"
   revision 3
 
   depends_on "rust" => :build
@@ -21,5 +21,11 @@ class Jobrog < Formula
     system bin/"job", "-d", "test", "done"
     output = shell_output "#{bin}/job -d test summary"
     assert_match(/0\s+testing jobrog/, output)
+  end
+  bottle do
+    root_url "https://github.com/dfhoughton/jobrog/releases/download/2.0.2/"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "bdad8351c9b21d60f21219df5418ede745524d96a9f1b5a1803aec88dd114c14"
+    sha256 cellar: :any_skip_relocation, sequoia: "7f477decbf7b3376a46bd8d7ca8590e1cf52609e13045315098791395e36a850"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "073daaf2ff0fdde62b3efe28c1c964692d4c436e14c8d6e03cf8c6a6ec196200"
   end
 end
