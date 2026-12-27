@@ -1,8 +1,8 @@
 class Jobrog < Formula
   desc "Command-line time tracking and note taking utility"
   homepage "https://github.com/dfhoughton/jobrog"
-  url "https://github.com/dfhoughton/jobrog/archive/refs/tags/2.0.3.tar.gz"
-  sha256 "154c9eb871fcc11a64c381e0c30f62e79a962d6beffed4905279226d3abce69c"
+  url "https://github.com/dfhoughton/jobrog/archive/refs/tags/2.0.4.tar.gz"
+  sha256 "5b685350125a20eb5e239455ef008a7b526afe8db35b7b4ab3951fd8099c38f1"
   revision 3
 
   depends_on "rust" => :build
@@ -23,9 +23,9 @@ class Jobrog < Formula
     assert_match(/0\s+testing jobrog/, output)
   end
   bottle do
-    root_url "https://github.com/dfhoughton/jobrog/releases/download/2.0.3/"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "48827ec980d9b242ac565653ca88d1d78541f9d56c44f8423947e4903241df10"
-    sha256 cellar: :any_skip_relocation, sequoia: "cfd582041456a7debcc6939b3e77832493ce02db37a04f603ece1d35eb4d7a85"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "5ea83ad3bdfe525a51e44f32ad990a8b53ea549200e1aa974f4f1b8930b4d396"
+    root_url "https://github.com/dfhoughton/jobrog/releases/download/2.0.4/"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "2a6c187babfab482f49e8c9285ffb7c5d4bc9add8de54ef6c87ce816a1fc4130"
+    sha256 cellar: :any_skip_relocation, sequoia: "9a3c448c0c69d903dfd6098d92ac71795fd9249fc23307ffafd566e5035b44e4"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "be20d28925ca610eb04fc141c210a00400d4ee89c6d8797938fe4eb9f5716fba"
   end
 end
